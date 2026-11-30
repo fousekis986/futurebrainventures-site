@@ -34,6 +34,38 @@ a.btn-light:hover{background:#FFFFFF}
 a.btn-ghost:hover{border-color:#F6F4EF}
 a.btn-dark:hover{background:#2A303A}
 body{background:#0E1116}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+a{-webkit-tap-highlight-color:rgba(246,244,239,.12)}
+@media (max-width:720px){
+header{padding:18px 20px !important;gap:8px 16px !important;flex-wrap:nowrap !important}
+header>a>svg{width:38px !important;height:33px !important}
+header>a>div>div:first-child{font-size:24px !important}
+header>a>div>div:last-child{font-size:10px !important}
+header nav{gap:4px 18px !important;font-size:13px !important}
+header nav a.nav,header nav a.btn-ghost{display:none}
+#top{padding:44px 20px 64px !important;gap:40px !important}
+#top>div{flex-basis:100% !important;gap:22px !important}
+#top h1{font-size:clamp(34px,10.4vw,52px) !important;line-height:1.06 !important}
+#top p,#contact p{font-size:18px !important}
+#top a.btn-light,#contact a.btn-light{display:block;width:100%;box-sizing:border-box;text-align:center}
+#top>svg{flex:0 0 auto !important;width:132px !important;max-width:none !important;margin:0 auto}
+#pillars>div,#contact>div{padding:64px 20px !important;gap:28px !important}
+#pillars>div>div:last-child>div{gap:18px !important;padding:20px 0 !important}
+#pillars>div>div:last-child>div>div:first-child{font-size:13px !important}
+#pillars>div>div:last-child>div>div:last-child{font-size:clamp(26px,8.6vw,40px) !important}
+#contact>div{align-items:stretch !important}
+#contact>div>div{flex-basis:100% !important}
+#contact>div>div:last-child{align-items:stretch !important}
+#contact h2{font-size:clamp(32px,9.6vw,44px) !important}
+#contact>div>div:last-child>div{font-size:clamp(13px,4.1vw,16px) !important;text-align:center}
+footer{padding:28px 20px calc(28px + env(safe-area-inset-bottom)) !important;font-size:12px !important}
+}
+@media (min-width:721px) and (max-width:899px){
+#top>svg{display:none}
+#top{padding:72px 32px 88px !important}
+#pillars>div,#contact>div{padding:80px 32px !important}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
